@@ -1,0 +1,33 @@
+#box{
+    text-align: center;
+    margin-top: 145px;
+    border-radius: 15px;
+    border-style: none;
+    box-shadow: 0px 15px 20px black;
+    margin-left: 470px;
+    margin-right: 470px;
+    padding-top: 15px;
+    padding-bottom: 25px;
+    background-color: blueviolet;
+}
+#n{
+    width: 85px;
+    height: 22px;
+    margin-left: 5px;
+    background-color: purple;
+    border-style: none;
+    border-radius: 7px;
+}
+body{
+    font-family: system-ui
+}
+input[type="submit"]{
+    background-color: purple;
+    color:white;
+    width: 120px;
+    height: 22px;
+    border-radius: 5px;
+    border-style: none;
+    
+}
+    
